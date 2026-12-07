@@ -1,5 +1,5 @@
 import type { MouseEvent } from 'react';
-import { ArrowUpRight } from 'lucide-react';
+import { Facebook, Instagram } from 'lucide-react';
 import { COMPANY_INFO } from '../data/venaryData';
 import { useLanguage } from '../i18n/LanguageContext';
 import { VenaryLogo } from './VenaryLogo';
@@ -118,22 +118,34 @@ export function Footer({ onNavigateSection }: FooterProps) {
               {COMPANY_INFO.location && <p>{COMPANY_INFO.location}</p>}
             </div>
 
-            <div className="flex flex-wrap items-center gap-4">
-              {COMPANY_INFO.socials.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  onClick={(e) => {
-                    if (social.href === '#contact') {
-                      handleNavClick(e, 'contact');
-                    }
-                  }}
-                  className="inline-flex items-center gap-1 text-sm font-medium text-zinc-300 hover:text-[#D91E2A] transition-colors"
-                >
-                  <span>{social.label}</span>
-                  <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-                </a>
-              ))}
+            <div className="pt-1">
+              <p className="text-xs font-medium uppercase tracking-wider text-zinc-400 mb-3">
+                {t.footer.socialsLabel}
+              </p>
+              <div className="flex flex-wrap items-center gap-3">
+                {COMPANY_INFO.socials.map((social) => {
+                  const accessibleLabel = `${t.footer.socialAriaPrefix} ${social.label}`;
+                  const SocialIcon =
+                    social.platform === 'facebook' ? Facebook : Instagram;
+
+                  return (
+                    <a
+                      key={social.platform}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={accessibleLabel}
+                      title={accessibleLabel}
+                      className="group inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-sm bg-white/5 border border-zinc-800 text-white hover:bg-[#800020] hover:border-[#D91E2A] hover:text-white hover:-translate-y-0.5 hover:scale-105 active:translate-y-0 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D91E2A]"
+                    >
+                      <SocialIcon
+                        className="w-4 h-4 sm:w-[18px] sm:h-[18px] transition-transform duration-200 group-hover:scale-110"
+                        aria-hidden="true"
+                      />
+                    </a>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>

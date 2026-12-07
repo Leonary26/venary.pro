@@ -152,6 +152,8 @@ export interface TranslationDictionary {
     navigationTitle: string;
     servicesTitle: string;
     contactTitle: string;
+    socialsLabel: string;
+    socialAriaPrefix: string;
     methodLink: string;
     rightsReserved: string;
     slogan: string;

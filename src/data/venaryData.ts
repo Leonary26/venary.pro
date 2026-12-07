@@ -25,9 +25,16 @@ export const COMPANY_INFO: CompanyInfo = {
   phone: '',
   location: '',
   socials: [
-    { label: 'LinkedIn', href: '#contact', platform: 'linkedin' },
-    { label: 'Instagram', href: '#contact', platform: 'instagram' },
-    { label: 'Behance', href: '#contact', platform: 'behance' },
+    {
+      label: 'Facebook',
+      href: 'https://www.facebook.com/p/Venary-61587696294288/',
+      platform: 'facebook',
+    },
+    {
+      label: 'Instagram',
+      href: 'https://www.instagram.com/venary_0/',
+      platform: 'instagram',
+    },
   ],
 };
 

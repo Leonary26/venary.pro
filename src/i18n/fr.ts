@@ -382,6 +382,8 @@ export const fr: TranslationDictionary = {
     navigationTitle: 'Navigation',
     servicesTitle: 'Services',
     contactTitle: 'Coordonnées & Réseaux',
+    socialsLabel: 'Suivre VENARY',
+    socialAriaPrefix: 'Suivre VENARY sur',
     methodLink: 'Notre méthode',
     rightsReserved: 'Tous droits réservés.',
     slogan: 'Donnons vie à vos idées numériques.',

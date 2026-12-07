@@ -49,7 +49,7 @@ export interface CompanyValue {
 export interface SocialLink {
   label: string;
   href: string;
-  platform: 'linkedin' | 'instagram' | 'behance' | 'x';
+  platform: 'facebook' | 'instagram' | 'linkedin' | 'behance' | 'x';
 }
 
 export interface CompanyInfo {

@@ -379,6 +379,8 @@ export const en: TranslationDictionary = {
     navigationTitle: 'Navigation',
     servicesTitle: 'Services',
     contactTitle: 'Contact & Socials',
+    socialsLabel: 'Follow VENARY',
+    socialAriaPrefix: 'Follow VENARY on',
     methodLink: 'Our Process',
     rightsReserved: 'All rights reserved.',
     slogan: 'Bringing your digital ideas to life.',
